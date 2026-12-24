@@ -1,0 +1,10 @@
+From: PayPal Security <alerts@paypa1-secure.example>
+Reply-To: help@other-domain.example
+Subject: Urgent: verify now or your account will be closed
+Authentication-Results: mx.example; spf=fail dkim=fail dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body><p>Act now, within 24 hours.</p>
+<a href="http://185.10.10.10/login">https://www.paypal.com/login</a>
+</body></html>
